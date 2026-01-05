@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Hair Routine Planner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="background-animation">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <div class="app-container">
+        <header>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                <i data-lucide="sun"></i>
+            </button>
+            <div class="logo">
+                <i data-lucide="sparkles"></i>
+                <h1>My Hair Routine</h1>
+            </div>
+            <p class="subtitle">Personalized Kerala-style hair care plan</p>
+        </header>
+
+        <main id="app-content">
+            <!-- Content will be injected here by script.js -->
+            <div class="intro-screen fade-in">
+                <h2>Discover Your Perfect Routine</h2>
+                <p>Tell us a little about your hair, and we'll craft a natural, weekly care plan just for you.</p>
+                <button id="start-btn" class="btn-primary">Start Planning <i data-lucide="arrow-right"></i></button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with 🌿 and Code</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
